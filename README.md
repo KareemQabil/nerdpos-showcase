@@ -4,7 +4,7 @@
 
 A point of sale for Egyptian restaurants. The waiter, the cashier, the kitchen and the owner work on the same order, each from their own screen.
 
-[Full showcase](https://kerimqabil.me/nerdpos/) · [بالعربي](https://kerimqabil.me/ar/nerdpos/)
+[Full showcase](https://kareemqabil.github.io/nerdpos/) · [بالعربي](https://kareemqabil.github.io/ar/nerdpos/)
 
 > The source code is private. The screens below come from the working prototype, filled with a made-up restaurant and one simulated day of sales.
 
@@ -65,4 +65,4 @@ The interface was designed right to left. Switching to English mirrors the layou
 | Production system | In development with NestJS, Prisma and PostgreSQL |
 | Use in a real restaurant | Not yet |
 
-Designed and built by [Kareem Qabil](https://github.com/KareemQabil).
+Designed and built by [Kareem Qabil](https://kareemqabil.com).
