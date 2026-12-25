@@ -61,8 +61,7 @@ The interface was designed right to left. Switching to English mirrors the layou
 
 | Part | State |
 |---|---|
-| Interactive prototype | Working, with made-up data and no server. It covers the floor, checks, kitchen, delivery, stock, reports and closing the day |
-| Production system | In development with NestJS, Prisma and PostgreSQL |
-| Use in a real restaurant | Not yet |
+| Interactive prototype | The source of these screens, with made-up data and no server. It covers the floor, checks, kitchen, delivery, stock, reports and closing the day |
+| NerdPOS | In daily use. Development continues with NestJS, Prisma and PostgreSQL |
 
 Designed and built by [Kareem Qabil](https://kareemqabil.com).
